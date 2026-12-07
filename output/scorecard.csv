@@ -1,22 +1,22 @@
 fund,index_fund,cagr_pct,volatility_pct,sharpe,max_drawdown_pct
-Nippon India Large Cap Fund,False,15.38,16.54,0.54,-40.0
-Mirae Asset Large Cap Fund,False,15.23,15.73,0.55,-37.4
+Nippon India Large Cap Fund,False,15.38,16.53,0.54,-40.0
+Mirae Asset Large Cap Fund,False,15.23,15.72,0.56,-37.4
 Invesco India Large Cap Fund,False,15.14,15.55,0.56,-36.9
-ICICI Prudential Large Cap Fund,False,14.69,15.19,0.54,-37.3
-SBI Large Cap Fund,False,14.45,15.25,0.52,-37.1
+ICICI Prudential Large Cap Fund,False,14.68,15.19,0.54,-37.3
+SBI Large Cap Fund,False,14.46,15.24,0.52,-37.1
 Canara Robeco Large Cap Fund,False,14.29,15.22,0.51,-32.6
-Edelweiss Large Cap Fund,False,14.23,15.05,0.51,-35.1
-Kotak Large Cap Fund,False,13.96,15.64,0.48,-36.9
-Axis Large Cap Fund,False,13.89,14.66,0.5,-30.1
-Aditya Birla Sun Life Large Cap Fund,False,13.8,15.34,0.48,-37.7
-Tata Large Cap Fund,False,13.3,15.77,0.43,-37.6
-Bandhan Large Cap Fund,False,13.29,15.57,0.44,-35.1
-HDFC Large Cap Fund,False,13.15,16.93,0.39,-40.8
+Edelweiss Large Cap Fund,False,14.22,15.04,0.51,-35.1
+Kotak Large Cap Fund,False,13.95,15.63,0.48,-36.9
+Axis Large Cap Fund,False,13.88,14.66,0.5,-30.1
+Aditya Birla Sun Life Large Cap Fund,False,13.8,15.33,0.48,-37.7
+Tata Large Cap Fund,False,13.32,15.76,0.43,-37.6
+Bandhan Large Cap Fund,False,13.29,15.56,0.44,-35.1
+HDFC Large Cap Fund,False,13.15,16.92,0.39,-40.8
 UTI Large Cap Fund,False,12.85,14.98,0.42,-34.7
-HSBC Large Cap Fund,False,12.64,16.32,0.38,-36.0
+HSBC Large Cap Fund,False,12.62,16.31,0.38,-36.0
 JM Large Cap Fund,False,12.54,13.51,0.45,-19.8
-Groww Large Cap Fund,False,12.46,16.06,0.37,-36.6
+Groww Large Cap Fund,False,12.48,16.06,0.37,-36.6
 Franklin India Large Cap Fund,False,12.37,15.47,0.38,-36.3
-LIC MF Large Cap Fund,False,12.06,15.24,0.36,-33.1
-UTI Nifty 50 Index Fund,True,12.0,16.02,0.34,-38.4
-DSP Large Cap Fund,False,11.92,16.48,0.33,-40.3
+LIC MF Large Cap Fund,False,12.05,15.24,0.36,-33.1
+UTI Nifty 50 Index Fund,True,12.0,16.01,0.34,-38.4
+DSP Large Cap Fund,False,11.92,16.47,0.33,-40.3
